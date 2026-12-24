@@ -16,3 +16,5 @@ jobs:
           cache: npm
       - run: npm install --no-audit --no-fund
       - run: npm test
+      - name: ChatGPT & Codex Plugin Autopilot
+        uses: imMamdouhaboammar/chatgpt-codex-plugin-autopilot@v2.2.0
