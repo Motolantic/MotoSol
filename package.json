@@ -1,0 +1,18 @@
+{
+  "name": "motosol",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MotoSol, Motolantic's bounded conversational AI foundation",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "cli": "node src/cli.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "openai": "^4.77.0"
+  }
+}
