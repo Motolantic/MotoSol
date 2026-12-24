@@ -121,3 +121,7 @@ The server accepts only `user` and `assistant` message roles, limits the convers
 ## Project status
 
 MotoSol is a product vision with an early executable foundation. The capabilities described here are goals, not a claim that integrations or production services already exist. Future implementation should preserve these boundaries as the product grows.
+
+## Random haiku
+
+![Random Haiku](https://chinmay29hub-haiku-readme.vercel.app/api?t=0)
