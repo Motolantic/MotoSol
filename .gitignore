@@ -1,0 +1,4 @@
+node_modules/
+.env
+motosol-context.txt
+*.log
